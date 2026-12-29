@@ -289,19 +289,19 @@ The chart expands 40 original work packages into 65 smaller stories. Each story 
 
 ## Team
 
-[FeedTrace](https://github.com/FeedTrace) is a Software Engineering team project. [Rupesh (@MR7star)](https://github.com/MR7star) set up the repository and contributed the initial project documentation. See the [contributor history](https://github.com/FeedTrace/FeedTrace/graphs/contributors) for work recorded in GitHub.
+**Team A11** · 23CSE311 Software Engineering · 2026–27
 
-### Proposed team responsibilities
+We are building FeedTrace for problem **UH2** at the Amrita School of Computing, Coimbatore.
 
-| Area | Responsibilities | What a teammate checks |
-| --- | --- | --- |
-| Feedback collection | Workspace access, forms, widget and inbox | A teammate from another workspace cannot read the message. |
-| AI analysis | Extract requests, suggest matches and test the model | Dark mode and a brightness slider stay separate. |
-| Product planning | Review requirements, preserve evidence, calculate scores and manage the roadmap | A roadmap card leads back to the original customer messages. |
-| Integrations and deployment | Connect GitHub and Discord, automate builds and monitor the cloud deployment | Retrying a failed import or issue creation leaves one record. |
-| Releases and analytics | Manage public updates, email preferences, delivery and reporting | Only eligible contributors hear about a release, and each receives one email. |
+| Team member | Assigned role |
+| --- | --- |
+| Letha Nikhil Raj | Front End Engineer |
+| [Muthu Rupesh M J](https://github.com/MR7star) | Test Engineer |
+| Rishikeshwar Vellingiri Thamizharasan | DevOps Engineer |
+| Vidhyadharan R P | Backend Engineer and **Scrum Master** |
+| Vijay Sathappan T | Fullstack Engineer |
 
-The team plans to record story owners in OpenProject. Everyone shares testing, peer review and the final demonstration.
+We share testing, peer review and the final demonstration. See the [GitHub contributor history](https://github.com/FeedTrace/FeedTrace/graphs/contributors) for contributions to this repository.
 
 ## Working on FeedTrace
 
