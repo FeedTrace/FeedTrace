@@ -8,7 +8,7 @@ FeedTrace helps product teams decide what to build and explain why. It brings fe
 >
 > This repository currently contains the project plan. The workflows, technology choices and APIs below describe the proposed product. There is no runnable application or live service in this repository yet.
 
-[Customer example](#one-message-two-requests) · [Features](#five-phases-of-feedtrace) · [Scoring](#how-priority-is-calculated) · [Architecture](#proposed-architecture) · [API](#planned-rest-api) · [Sprint plan](#delivery-plan) · [Contributing](#working-on-feedtrace)
+[Customer example](#one-message-two-requests) · [Features](#five-phases-of-feedtrace) · [Scoring](#how-priority-is-calculated) · [Architecture](#proposed-architecture) · [API](#planned-rest-api) · [Sprint plan](#delivery-plan) · [Team](#team) · [Contributing](#working-on-feedtrace)
 
 ## The problem
 
@@ -286,6 +286,22 @@ The chart expands 40 original work packages into 65 smaller stories. Each story 
 - **Progress** counts accepted stories only. Plot remaining story points against active days. Estimate the time left by dividing remaining points by the average points accepted per active day. Wait for completed work before making a forecast.
 
 </details>
+
+## Team
+
+[FeedTrace](https://github.com/FeedTrace) is a Software Engineering team project. [Rupesh (@MR7star)](https://github.com/MR7star) set up the repository and contributed the initial project documentation. See the [contributor history](https://github.com/FeedTrace/FeedTrace/graphs/contributors) for work recorded in GitHub.
+
+### Proposed team responsibilities
+
+| Area | Responsibilities | What a teammate checks |
+| --- | --- | --- |
+| Feedback collection | Workspace access, forms, widget and inbox | A teammate from another workspace cannot read the message. |
+| AI analysis | Extract requests, suggest matches and test the model | Dark mode and a brightness slider stay separate. |
+| Product planning | Review requirements, preserve evidence, calculate scores and manage the roadmap | A roadmap card leads back to the original customer messages. |
+| Integrations and deployment | Connect GitHub and Discord, automate builds and monitor the cloud deployment | Retrying a failed import or issue creation leaves one record. |
+| Releases and analytics | Manage public updates, email preferences, delivery and reporting | Only eligible contributors hear about a release, and each receives one email. |
+
+The team plans to record story owners in OpenProject. Everyone shares testing, peer review and the final demonstration.
 
 ## Working on FeedTrace
 
